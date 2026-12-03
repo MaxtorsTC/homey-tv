@@ -1,0 +1,9 @@
+{
+  "name": "homey-tv",
+  "version": "1.0.0",
+  "description": "Homey dashboard til Samsung TV",
+  "packageType": "app",
+  "appName": "Homey Dashboard",
+  "appPath": "index.html",
+  "keys": []
+}
